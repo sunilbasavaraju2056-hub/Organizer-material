@@ -1,0 +1,18 @@
+{
+  "challenge":"end-to-end-devsecops-pipeline",
+  "type":"architecture-design",
+  "mandatory_stages":12,
+  "implementation_restricted":true,
+  "credential_required":false,
+  "cloud_required":false,
+  "success_criteria":[
+    "complete architecture diagram",
+    "12-stage analysis",
+    "tool selections",
+    "quality and security gates",
+    "failure handling",
+    "immutable artifact promotion",
+    "production deployment and rollback",
+    "monitoring feedback"
+  ]
+}
