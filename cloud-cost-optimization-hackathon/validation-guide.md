@@ -1,0 +1,1 @@
+Run CSV validators and pytest. Total monthly and breakdown must equal $1,405. Resource IDs must match in billing, utilization, and inventory. Calculator must produce approximately $916.90 proposed, $488.10 monthly savings, $585.72 per month? No: annual $5,857.20, and 34.7% reduction. Formatting and validate must pass locally. Never run Terraform apply.

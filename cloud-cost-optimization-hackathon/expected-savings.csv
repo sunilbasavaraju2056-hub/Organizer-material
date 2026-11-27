@@ -1,0 +1,13 @@
+assumption,resource_id,current_monthly_cost,proposed_factor,proposed_monthly_cost,monthly_savings
+right_size,i-dev-web,120.00,0.50,60.00,60.00
+schedule_or_right_size,i-test-api,96.00,0.50,48.00,48.00
+right_size,i-stage-web,180.00,0.70,126.00,54.00
+right_size,i-prod-api,320.00,0.90,288.00,32.00
+delete_with_confirmation,vol-dev-old,45.00,0.00,0.00,45.00
+resize,vol-overprod,120.00,0.40,48.00,72.00
+lifecycle,s3-acme-app,150.00,0.70,105.00,45.00
+network_opt,nat-dev,74.00,0.60,44.40,29.60
+remove_if_safe,alb-unused,35.00,0.00,0.00,35.00
+workload_right_size,eks-dev,65.00,0.50,32.50,32.50
+autoscale,eks-prod,100.00,0.75,75.00,25.00
+data_optimization,data-transfer,100.00,0.90,90.00,10.00

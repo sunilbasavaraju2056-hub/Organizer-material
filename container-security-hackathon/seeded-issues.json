@@ -1,0 +1,14 @@
+[
+  {"id":"CS-01","file":"Dockerfile","issue":"obsolete base image"},
+  {"id":"CS-02","file":"Dockerfile","issue":"outdated OS packages"},
+  {"id":"CS-03","file":"application/requirements.txt","issue":"outdated vulnerable Python packages"},
+  {"id":"CS-04","file":"Dockerfile","issue":"root default user"},
+  {"id":"CS-05","file":"Dockerfile","issue":"unnecessary packages"},
+  {"id":"CS-06","file":"Dockerfile","issue":"missing healthcheck"},
+  {"id":"CS-07","file":"Dockerfile","issue":"0777 application permissions"},
+  {"id":"CS-08","file":"Dockerfile, application/config.py","issue":"dummy token in image/source"},
+  {"id":"CS-09","file":"Dockerfile, docker-compose.yml","issue":"ports 22 and 2222 exposed"},
+  {"id":"CS-10","file":"Dockerfile, compose","issue":"unsafe build/runtime practices"},
+  {"id":"CS-11","file":"Dockerfile","issue":"missing OCI metadata"},
+  {"id":"CS-12","file":"docker-compose.yml","issue":"privileged container"}
+]

@@ -1,0 +1,1 @@
+Validate trigger text, dependency paths, APP_ENV, pytest command, Docker context, artifact path, job dependencies, and port mapping using `python scripts/validate-pipeline.py`. Run tests with APP_ENV=test and Docker validation only when Docker is available. GitHub Actions success cannot be claimed unless the workflow executes remotely.

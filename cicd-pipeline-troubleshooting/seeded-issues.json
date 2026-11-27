@@ -1,0 +1,10 @@
+[
+{"number":1,"file":".github/workflows/build-deploy.yml","location":"on.push/pull_request branches","failure":"workflow does not trigger on main","root_cause":"branches: [broken]","solution":"use main or the intended branch"},
+{"number":2,"file":".github/workflows/build-deploy.yml","location":"test job Install dependencies","failure":"requirements.txt at repository root missing","root_cause":"incorrect dependency path","solution":"pip install -r application/requirements.txt"},
+{"number":3,"file":"application/config.py and workflow test/build jobs","location":"APP_ENV loading","failure":"RuntimeError APP_ENV is required","root_cause":"APP_ENV missing or incorrectly supplied","solution":"supply APP_ENV=test locally and in test/build jobs"},
+{"number":4,"file":".github/workflows/build-deploy.yml","location":"test job Run tests","failure":"pytest path does not exist","root_cause":"tests-do-not-exist directory","solution":"python -m pytest -q tests"},
+{"number":5,"file":".github/workflows/build-deploy.yml","location":"build job working-directory","failure":"Docker context cannot be found","root_cause":"wrong-directory plus repository root context mismatch","solution":"run from repository root, docker build -t ... ."},
+{"number":6,"file":".github/workflows/build-deploy.yml","location":"Generate/Publish artifact steps","failure":"archive missing or upload path missing","root_cause":"missing-directory and does-not-exist.zip","solution":"create artifact/application.zip and upload that path"},
+{"number":7,"file":".github/workflows/build-deploy.yml","location":"build/deploy needs fields","failure":"build waits for nonexistent tests or deploy skips build","root_cause":"build needs tests; deploy needs test","solution":"build needs test and deploy needs build"},
+{"number":8,"file":".github/workflows/build-deploy.yml","location":"deploy run command","failure":"image or host port mismatch","root_cause":"port 5001:5000 instead of 5000:5000","solution":"docker run -d --name ... -p 5000:5000 ..."}
+]

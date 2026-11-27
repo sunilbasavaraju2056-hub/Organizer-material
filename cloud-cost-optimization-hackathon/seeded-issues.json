@@ -1,0 +1,12 @@
+[
+{"number":1,"resources":["i-dev-web","i-test-api","i-stage-web"],"file":"infrastructure/ec2.tf"},
+{"number":2,"resources":["i-dev-web","i-test-api"],"file":"billing/resource-utilization.csv"},
+{"number":3,"resources":["vol-dev-old"],"file":"infrastructure/storage.tf"},
+{"number":4,"resources":["vol-overprod"],"file":"infrastructure/storage.tf"},
+{"number":5,"resources":["s3-acme-app"],"file":"infrastructure/storage.tf"},
+{"number":6,"resources":["alb-unused"],"file":"infrastructure/networking.tf"},
+{"number":7,"resources":["nat-dev"],"file":"infrastructure/networking.tf"},
+{"number":8,"resources":["eks-dev","eks-prod"],"file":"infrastructure/eks.tf"},
+{"number":9,"resources":["eks-dev","eks-prod"],"file":"infrastructure/eks.tf"},
+{"number":10,"resources":"untagged resources","file":"infrastructure/*.tf"}
+]

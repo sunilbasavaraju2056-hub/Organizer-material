@@ -1,0 +1,1 @@
+Unit tests: 3 pass. Docker: image builds and container reports healthy. Application endpoints: `/`, `/health`, `/api/info`, and `/api/products` respond. Artifact: `artifact/application.zip` exists and is uploaded. Workflow: test -> build -> deploy.
